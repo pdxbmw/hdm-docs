@@ -35,4 +35,3 @@ Navigate through the sections using the sidebar to explore different aspects of 
 - **Framework:** Reflex (Python-based web framework)
 - **Database:** PostgreSQL with SQLModel ORM
 - **Authentication:** Clerk (passwordless authentication)
-- **Deployment:** Docker containers on cloud platforms
