@@ -40,23 +40,3 @@ Another challenge was handling the flexible hierarchy structure. Models can have
 Database performance was a consideration, particularly for the Results page which needs to load many related records. The schema uses foreign key relationships with appropriate indexes, and the database queries are structured to minimize round trips. SQLModel's relationship loading helps by fetching related records efficiently.
 
 User interface challenges included making the evaluation form intuitive despite the mathematical complexity underneath. The slider interface for comparisons, progress indicators, and tree visualization all contribute to making the process clearer. The help dialog provides context about AHP methodology for users who need it.
-
-## Future Considerations
-
-There are several areas where the application could be enhanced. Export functionality for results would be valuable, researchers often need to include tables and charts in publications or reports. PDF generation, Excel export, and chart image download would support this need.
-
-Additional visualization options could make results more interpretable. Weight distribution charts, sensitivity analysis graphs showing how results change with different assumptions, and comparison heatmaps could all provide insights beyond the current tables.
-
-The aggregation method could be made configurable. While arithmetic mean is currently used, some researchers prefer geometric mean for aggregating expert weights. Offering both options would increase flexibility.
-
-Testing coverage could be expanded. The application currently relies on manual testing and database constraints for validation. Comprehensive unit tests for calculation logic, integration tests for database operations, and end-to-end tests for user workflows would increase confidence in the system's correctness.
-
-Performance optimization for very large models would be beneficial. The current implementation handles typical research models (tens of criteria and alternatives) well, but models with hundreds of elements might encounter performance issues in the matrix calculations. Caching intermediate results and optimizing query patterns could address this.
-
-## Conclusion
-
-The HDM application provides researchers with a tool for conducting structured multi-criteria decision analysis. It implements the Analytic Hierarchy Process methodology, handles multiple expert evaluations, and performs statistical analysis on the results. The application is built using Python-based web technologies and can be deployed as a containerized application.
-
-The development process involved learning new frameworks, implementing established mathematical methods, designing a database schema that balances normalization with practical needs, and creating a user interface that makes complex methodology accessible. The result is a functional application that supports Dr. Daim's research program and can serve the broader ETM research community.
-
-This project provided hands-on experience with full-stack web development, scientific computing in Python, database design and ORM usage, containerization and deployment, and translating research methodology into software. It demonstrates how modern web technologies can be applied to academic research tools while maintaining the mathematical rigor required for scholarly work.
